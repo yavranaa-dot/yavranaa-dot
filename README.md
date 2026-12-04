@@ -3,6 +3,10 @@
 - 🌱 I’m currently learning coding and exploring GitHub.
 - 💻 Working on building my first projects.
 - 📫 How to reach me: Right here on GitHub!
+### 🚀 My Live Projects
+- 🌐 **[Personal Link-in-Bio Hub](https://github.io)** — My main portfolio card
+- 🧮 **[Dark-Mode Calculator](https://github.io)** — Interactive web calculator
+- ✅ **[To-Do List App](https://github.io)** — Task tracker with browser storage
 
 <!--
 **yavranaa-dot/yavranaa-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
