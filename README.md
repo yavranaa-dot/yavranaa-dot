@@ -1,4 +1,8 @@
-## Hi there 👋
+### Hi there 👋 I'm yavranaa-dot!
+
+- 🌱 I’m currently learning coding and exploring GitHub.
+- 💻 Working on building my first projects.
+- 📫 How to reach me: Right here on GitHub!
 
 <!--
 **yavranaa-dot/yavranaa-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
